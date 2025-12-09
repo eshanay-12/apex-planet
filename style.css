@@ -1,0 +1,105 @@
+/* Global styling */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #d0e8ff, #f2f2ff);
+    text-align: center;
+}
+
+/* Header */
+header {
+    padding: 40px 10px;
+}
+
+.title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1d4ed8;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #374151;
+    opacity: 0.8;
+}
+
+/* Card Section */
+.card {
+    width: 90%;
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    animation: slideUp 1.2s ease;
+}
+
+.hero-img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+.hero-img:hover {
+    transform: scale(1.05);
+}
+
+.info {
+    font-size: 16px;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.link-btn,
+.action-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    margin: 8px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.link-btn {
+    background: #2563eb;
+    color: white;
+}
+
+.link-btn:hover {
+    background: #1e40af;
+}
+
+.action-btn {
+    background: #10b981;
+    color: white;
+    border: none;
+}
+
+.action-btn:hover {
+    background: #059669;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    color: #4b5563;
+    font-size: 14px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
